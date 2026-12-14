@@ -1,0 +1,3 @@
+C:\Users\Andrei\AppData\Roaming\NuGet\NuGet.Config:1-200
+CadastroProjeto\obj\CadastroProjeto.csproj.nuget.dgspec.json:1-40
+CadastroProjeto\obj\project.assets.json:90-130

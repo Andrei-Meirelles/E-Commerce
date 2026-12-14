@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B21B1CA-E256-BA23-9442-AEFC644A562F}|CadastroProjeto\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\cadastroprojeto\\e-commerce.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{8B21B1CA-E256-BA23-9442-AEFC644A562F}|CadastroProjeto\\E-Commerce.csproj|solutionrelative:cadastroprojeto\\e-commerce.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B21B1CA-E256-BA23-9442-AEFC644A562F}|CadastroProjeto\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\cadastroprojeto\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8B21B1CA-E256-BA23-9442-AEFC644A562F}|CadastroProjeto\\E-Commerce.csproj|solutionrelative:cadastroprojeto\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\ProdutoDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\UsuarioService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\Documents\\Projetos\\ProjetoMIragnum\\ProjetoMIragnum\\MinhaApi\\Service\\UsuarioService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\AppData\\Roaming\\Microsoft\\UserSecrets\\6725d621-63c1-4d2e-8e52-0591d42bc56f\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ItemCarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ItemCarrinhoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ProdutoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ItemCarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ProdutoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ProdutoRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\ItemCarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\DtoLogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\UsuarioDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\UsuarioRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\DbContext\\UsuarioContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\UsuarioController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "E-Commerce.http",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\CadastroProjeto\\E-Commerce.http",
+              "RelativeDocumentMoniker": "CadastroProjeto\\E-Commerce.http",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\CadastroProjeto\\E-Commerce.http",
+              "RelativeToolTip": "CadastroProjeto\\E-Commerce.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-14T20:55:00.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\CadastroProjeto\\appsettings.json",
+              "RelativeDocumentMoniker": "CadastroProjeto\\appsettings.json",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\CadastroProjeto\\appsettings.json",
+              "RelativeToolTip": "CadastroProjeto\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T20:55:36.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\ProjetoMIragnum\\ProjetoMIragnum\\MinhaApi\\Service\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "..\\ProjetoMIragnum\\ProjetoMIragnum\\MinhaApi\\Service\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\ProjetoMIragnum\\ProjetoMIragnum\\MinhaApi\\Service\\UsuarioService.cs",
+              "RelativeToolTip": "..\\ProjetoMIragnum\\ProjetoMIragnum\\MinhaApi\\Service\\UsuarioService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:49:19.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoDto.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\ProdutoDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\ProdutoDto.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\ProdutoDto.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\ProdutoDto.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:03:51.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ItemCarrinho.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:41:01.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ItemCarrinhoController.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ItemCarrinhoController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ItemCarrinhoController.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ItemCarrinhoController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ItemCarrinhoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:40:47.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:40:36.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ItemCarrinho.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:40:28.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ProdutoService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\ProdutoService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:40:22.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ProdutoRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\ProdutoRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAywC0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:39:19.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\ItemCarrinho.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:34:31.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Produtos.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Produtos.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Produtos.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Produtos.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Produtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T14:34:22.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Program.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:52:45.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Andrei\\AppData\\Roaming\\Microsoft\\UserSecrets\\6725d621-63c1-4d2e-8e52-0591d42bc56f\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\6725d621-63c1-4d2e-8e52-0591d42bc56f\\secrets.json",
+              "ToolTip": "C:\\Users\\Andrei\\AppData\\Roaming\\Microsoft\\UserSecrets\\6725d621-63c1-4d2e-8e52-0591d42bc56f\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\6725d621-63c1-4d2e-8e52-0591d42bc56f\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-11T21:59:59.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\UsuarioService.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Service\\UsuarioService.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:08:30.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DtoLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\DtoLogin.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\DtoLogin.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\DtoLogin.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\DtoLogin.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T21:32:42.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\UsuarioDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\UsuarioDto.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\UsuarioDto.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Dto\\UsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:19:31.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\UsuarioRepository.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Repository\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T20:08:17.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UsuarioContext.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\DbContext\\UsuarioContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\DbContext\\UsuarioContext.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\DbContext\\UsuarioContext.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\DbContext\\UsuarioContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T14:01:39.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Usuario.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Usuario.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Model\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:58:06.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\Andrei\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\CadastroProjeto\\CadastroProjeto\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T13:57:45.003Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
