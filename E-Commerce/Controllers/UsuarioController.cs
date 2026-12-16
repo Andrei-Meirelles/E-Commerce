@@ -2,6 +2,7 @@
 using CadastroProjeto.Service;
 using Microsoft.AspNetCore.Http.HttpResults;
 using Microsoft.AspNetCore.Mvc;
+using Model;
 
 namespace CadastroProjeto.Controllers
 {
@@ -18,7 +19,7 @@ namespace CadastroProjeto.Controllers
             _Serv = serv;
         }
 
-        [HttpPost]
+        [HttpPost("Cadastrar")]
         public async Task<IActionResult> Cadastrar(UsuarioDto usuariodto)
         {
             var cadastrar = await _Serv.Cadastrar(usuariodto);
@@ -44,7 +45,7 @@ namespace CadastroProjeto.Controllers
                 return NotFound("Usuario não encontrado");
             }
 
-            return Ok("Login efetuado");
+            return Ok($"Login efetuado\n\nToken:{login}");
 
 
         } 

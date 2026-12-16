@@ -11,8 +11,8 @@ namespace CadastroProjeto
 
         }
 
-        public DbSet<Usuarios> Usuario { get; set; }
-        public DbSet<Produtos> Produto { get; set; }
+        public DbSet<Usuarios> Usuarios { get; set; }
+        public DbSet<Produtos> Produtos { get; set; }
 
         public DbSet<ItemCarrinhos> ItemCarrinho { get; set; }
 

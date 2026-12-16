@@ -14,12 +14,12 @@ namespace CadastroProjeto.Repository
 
         public async Task<List<Produtos>> ListarProduto()
         {
-            return await _uc.Produto.ToListAsync();
+            return await _uc.Produtos.AsNoTracking().ToListAsync();
         }
 
         public async Task<Produtos?> ListarProdutoID(int id)
         {
-            return  await _uc.Produto.FindAsync(id);
+            return  await _uc.Produtos.FindAsync(id);
 
           
         }
@@ -28,7 +28,7 @@ namespace CadastroProjeto.Repository
 
         {
 
-           _uc.Produto.Add(produto);
+           _uc.Produtos.Add(produto);
 
 
 
@@ -37,7 +37,7 @@ namespace CadastroProjeto.Repository
 
         }
 
-        public async Task AtualizarProduto(Produtos produtos)
+        public async Task AtualizarProduto()
         {
             await _uc.SaveChangesAsync();
 
@@ -45,7 +45,7 @@ namespace CadastroProjeto.Repository
 
         public async Task RemoverProduto(Produtos produtos)
         {
-             _uc.Produto.Remove(produtos);
+             _uc.Produtos.Remove(produtos);
 
             await _uc.SaveChangesAsync();
 

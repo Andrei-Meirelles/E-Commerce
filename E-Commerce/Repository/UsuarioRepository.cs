@@ -14,19 +14,19 @@ namespace CadastroProjeto.Repository
 
          public async Task Cadastrar(Usuarios usuario)
         {
-            _context.Usuario.Add(usuario);
+            _context.Usuarios.Add(usuario);
             await _context.SaveChangesAsync();
         }
 
         public async Task<bool> Emailexist(string Email)
         {
-            return await _context.Usuario.AnyAsync(u => u.Email == Email);
+            return await _context.Usuarios.AnyAsync(u => u.Email == Email);
        
         }
 
         public async Task<Usuarios?> FirstOrDefault(string Email)
         {
-            return await _context.Usuario.FirstOrDefaultAsync(u => u.Email == Email);
+            return await _context.Usuarios.FirstOrDefaultAsync(u => u.Email == Email);
 
         }
 
