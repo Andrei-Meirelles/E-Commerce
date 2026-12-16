@@ -32,49 +32,56 @@ namespace CadastroProjeto.Service
         }
 
 
-        public async Task AdicionarPServ(ProdutoDto produto)
+        public async Task<Produtos?> AdicionarPServ(ProdutoDto produto)
         {
             if (produto == null)
             {
-                return;
+                return null;
             }
 
             var novoproduto = new Produtos(produto.Nome, produto.Preco, produto.Quantidade);
 
             await _rep.AdicionarProduto(novoproduto);
 
+            return novoproduto;
+
 
 
         }
-        public async Task AtualizarPServ(int id,ProdutoDto produto)
+        public async Task<Produtos?> AtualizarPServ(int id,ProdutoDto produto)
 
         {
             if (produto == null)
             {
-                return;
+                return null;
             }
             var produtoOld = await _rep.ListarProdutoID(id);
 
             if (produtoOld == null)
             {
-                return;
+                return null;
             }
 
             produtoOld.Nome = produto.Nome;
             produtoOld.Preco = produto.Preco;
             produtoOld.Quantidade = produto.Quantidade;
 
+            await _rep.AtualizarProduto();
+
+            return produtoOld;
 
         }
 
-        public async Task RemoverPServ(int id)
+        public async Task<bool> RemoverPServ(int id)
         {
             var produto = await _rep.ListarProdutoID(id);
             if(produto == null)
             {
-                return;
+                return false;
             }
             await _rep.RemoverProduto(produto);
+
+            return true;
 
 
         }

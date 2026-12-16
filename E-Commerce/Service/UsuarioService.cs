@@ -27,6 +27,9 @@ namespace CadastroProjeto.Service
             {
                 return false;
             }
+
+            
+
             string senhasegura = BCrypt.Net.BCrypt.HashPassword(usuarioDto.Senha);
             var usuarionovo = new Usuarios(usuarioDto.Nome, usuarioDto.Email, senhasegura);
             await _Repo.Cadastrar(usuarionovo);
@@ -66,7 +69,7 @@ namespace CadastroProjeto.Service
             {
 
                 new Claim(ClaimTypes.Name, dtoLogin.Email),
-                new Claim(ClaimTypes.Role, dtoLogin.Cargo)
+                new Claim(ClaimTypes.Role, emailexist.Cargo)
 
             }),
 
