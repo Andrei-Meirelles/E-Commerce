@@ -69,7 +69,8 @@ namespace CadastroProjeto.Service
             {
 
                 new Claim(ClaimTypes.Name, dtoLogin.Email),
-                new Claim(ClaimTypes.Role, emailexist.Cargo)
+                new Claim(ClaimTypes.Role, emailexist.Cargo),
+                new Claim(ClaimTypes.NameIdentifier, emailexist.Id.ToString())
 
             }),
 
