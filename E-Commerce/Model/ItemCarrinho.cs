@@ -8,5 +8,13 @@
         public int Quantidade { get; set; }
 
 
+        public ItemCarrinhos(int produtoid, int usuarioid, int quantidade)
+        {
+            ProdutoId = produtoid;
+            UsuarioId = usuarioid;
+            Quantidade = quantidade;
+        }
+
+
     }
 }

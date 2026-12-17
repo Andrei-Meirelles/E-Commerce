@@ -3,20 +3,20 @@ using Microsoft.EntityFrameworkCore;
 
 namespace CadastroProjeto.Repository
 {
-    public class ItemCarrinho
+    public class ItemCarrinhoRepository
     {
 
         private readonly UsuarioContext _repo;
 
-        public ItemCarrinho(UsuarioContext repo)
+        public ItemCarrinhoRepository(UsuarioContext repo)
         {
             _repo = repo;
         }
 
 
-        public async Task<List<ItemCarrinhos>> ListarCarrinho()
+        public async Task<List<ItemCarrinhos>> ListarCarrinho(int id)
         {
-            return await _repo.ItemCarrinho.ToListAsync();
+            return await _repo.ItemCarrinho.Where(x => x.UsuarioId == id).ToListAsync();
         }
 
 
