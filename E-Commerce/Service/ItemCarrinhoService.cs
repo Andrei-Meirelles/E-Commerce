@@ -76,9 +76,63 @@ namespace CadastroProjeto.Service
 
             var carrinhonovo = new ItemCarrinhos(produto.Id, id, carrinho.Quantidade);
 
+            if(carrinho.Quantidade > produto.Quantidade)
+            {
+                return false;
+            }
+
             await _rep.AdicionarNoCarrinho(carrinhonovo);
 
             return true;
+
+
+        }
+
+        public async Task<ItemCarrinhos?> Atualizarcarrinho(int id,int usuarioid,CarrinhoDtoQuantidade quantidade)
+        {
+
+            if (quantidade == null)
+            {
+                return null;
+            }
+            var produtoVelho = await _rep.ListarCarrinhoId(id, usuarioid);
+
+
+            if (produtoVelho == null)
+            {
+                return null;
+            }
+            var produto = await _repP.ListarProdutoID(produtoVelho.ProdutoId);
+
+            if (produto == null)
+            {
+                return null;
+            }
+
+
+            if (quantidade.Quantidade > produto.Quantidade)
+            {
+                return null;
+
+            }
+            produtoVelho.Quantidade = quantidade.Quantidade;
+
+
+
+            await _rep.Atualizarcarrinho();
+
+            return produtoVelho;
+
+
+
+
+        }
+
+        public async Task<bool> RemoverCarrinho(int id, int usuarioid)
+        {
+
+
+
 
 
         }

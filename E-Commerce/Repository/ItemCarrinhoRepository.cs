@@ -1,5 +1,6 @@
 ﻿using CadastroProjeto.Model;
 using Microsoft.EntityFrameworkCore;
+using Model;
 
 namespace CadastroProjeto.Repository
 {
@@ -19,6 +20,13 @@ namespace CadastroProjeto.Repository
             return await _repo.ItemCarrinho.Where(x => x.UsuarioId == id).ToListAsync();
         }
 
+        public async Task<ItemCarrinhos?> ListarCarrinhoId(int id,int usuariosid)
+        {
+            return await _repo.ItemCarrinho.FirstOrDefaultAsync(x => x.Id == id && x.UsuarioId == usuariosid);
+        }
+
+
+
 
         public async Task AdicionarNoCarrinho(ItemCarrinhos carrinho)
 
@@ -33,7 +41,7 @@ namespace CadastroProjeto.Repository
 
         }
 
-        public async Task Atualizarcarrinho(ItemCarrinhos itemCarrinhos)
+        public async Task Atualizarcarrinho()
         {
             await _repo.SaveChangesAsync();
 
@@ -46,5 +54,8 @@ namespace CadastroProjeto.Repository
             await _repo.SaveChangesAsync();
 
         }
+
+
+        
     }
 }
