@@ -23,12 +23,19 @@ namespace CadastroProjeto.Controllers
         [HttpGet]
 
 
-        public async Task<IActionResult> Get(CarrinhoDto carrinho)
+        public async Task<IActionResult> Get()
         {
 
-            var usuarioid = int.Parse(User.FindFirst(ClaimTypes.NameIdentifier)!.Value);
+            var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
 
-           var carrinhoLista = await _ics.Get(usuarioid);
+            if (claim == null || !int.TryParse(claim.Value, out int usuarioid))
+
+            {
+                return Unauthorized();
+
+            }
+
+            var carrinhoLista = await _ics.Get(usuarioid);
 
            
 
@@ -41,7 +48,7 @@ namespace CadastroProjeto.Controllers
         {
             var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
 
-            if (claim == null || int.TryParse(claim.Value, out int usuarioid))
+            if (claim == null || !int.TryParse(claim.Value, out int usuarioid))
 
             {
                 return Unauthorized();
@@ -58,5 +65,37 @@ namespace CadastroProjeto.Controllers
 
            
         }
+        [HttpPut("{id}")]
+
+
+        public async Task<IActionResult> AtualizarCarrinho(int id,CarrinhoDtoQuantidade quantidade)
+
+        {
+            var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
+
+            if (claim == null || !int.TryParse(claim.Value, out int usuarioid))
+
+            {
+                return Unauthorized();
+
+            }
+
+            var atualizarCarrinho = await _ics.Atualizarcarrinho(id, usuarioid, quantidade);
+
+
+            if (atualizarCarrinho == null)
+            {
+                return NotFound();
+            }
+
+            return Ok();
+
+        }
+
+
+        
+                
+        
+        
     }
 }
