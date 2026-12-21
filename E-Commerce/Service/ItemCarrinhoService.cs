@@ -30,7 +30,7 @@ namespace CadastroProjeto.Service
 
 
 
-                var item = (await _repP.ListarProdutoID(idP.Id));
+                var item = (await _repP.ListarProdutoID(idP.IdProduto));
 
                 if (item == null)
                 {
@@ -65,7 +65,7 @@ namespace CadastroProjeto.Service
 
 
 
-        public async Task<bool?> AdicionarProduto(CarrinhoDto carrinho,int id)
+        public async Task<bool?> AdicionarProduto(CarrinhoSemUsuarioid carrinho,int usuarioid)
         {
 
             var produto = await _repP.ListarProdutoID(carrinho.ProdutoId);
@@ -73,17 +73,59 @@ namespace CadastroProjeto.Service
             {
                 return null;
             }
-
-            var carrinhonovo = new ItemCarrinhos(produto.Id, id, carrinho.Quantidade);
-
-            if(carrinho.Quantidade > produto.Quantidade)
+            var existe = await _rep.FirstOrDefault(produto.Id, usuarioid);
+            if (existe == null)
             {
-                return false;
+                var carrinhonovo = new ItemCarrinhos(produto.Id, usuarioid, carrinho.Quantidade);
+
+                if (carrinho.Quantidade > produto.Quantidade || carrinho.Quantidade <= 0)
+                {
+                    return false;
+                }
+
+
+             
+
+
+                await _rep.AdicionarNoCarrinho(carrinhonovo);
+
+
+
+                return true;
+
+
+
             }
 
-            await _rep.AdicionarNoCarrinho(carrinhonovo);
 
-            return true;
+            else
+            {
+
+                var TotalQ = carrinho.Quantidade + existe.Quantidade;
+
+                if (TotalQ > produto.Quantidade || TotalQ <= 0 || carrinho.Quantidade <= 0)
+                {
+                    return false;
+                }
+
+ 
+
+             
+
+
+               
+                existe.Quantidade = TotalQ;
+
+              
+
+
+                await _rep.Atualizarcarrinho();
+
+
+
+                return true;
+
+            }
 
 
         }
@@ -102,7 +144,7 @@ namespace CadastroProjeto.Service
             {
                 return null;
             }
-            var produto = await _repP.ListarProdutoID(produtoVelho.ProdutoId);
+            var produto = await _repP.ListarProdutoID(produtoVelho.IdProduto);
 
             if (produto == null)
             {
@@ -131,7 +173,20 @@ namespace CadastroProjeto.Service
         public async Task<bool> RemoverCarrinho(int id, int usuarioid)
         {
 
+            var usuario = await _rep.ListarCarrinhoId(id, usuarioid);
 
+            if (usuario == null)
+            {
+                return false;
+            }
+
+            await _rep.RemoverPCarrinho(usuario);
+
+
+            return true;
+
+
+                
 
 
 

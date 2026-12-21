@@ -44,6 +44,10 @@ builder.Services.AddSwaggerGen(options =>
 
 builder.Services.AddScoped<UsuarioService>();
 builder.Services.AddScoped<UsuarioRepository>();
+builder.Services.AddScoped<ProdutoService>();
+builder.Services.AddScoped<ProdutoRepository>();
+builder.Services.AddScoped<ItemCarrinhoService>();
+builder.Services.AddScoped<ItemCarrinhoRepository>();
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme).AddJwtBearer(options =>
 {
 

@@ -3,36 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\service\\itemcarrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\service\\itemcarrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\repository\\itemcarrinhorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\repository\\itemcarrinhorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\service\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\service\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\dto\\carrinhodtoquantidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\dto\\carrinhodtoquantidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\service\\itemcarrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\service\\itemcarrinhoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\controllers\\itemcarrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\controllers\\itemcarrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\repository\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\repository\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\model\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\dto\\carrinhosemusuarioid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\dto\\carrinhosemusuarioid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\dto\\carrinhodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,16 +35,36 @@
       "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\dto\\carrinhodtoresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\dto\\carrinhodtoquantidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\dto\\carrinhodtoquantidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\service\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\service\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\model\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\model\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\model\\produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\service\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\service\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|solutionrelative:e-commerce\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{61EB0C26-7856-FFE4-D9A9-746B9AE31137}|E-Commerce\\E-Commerce.csproj|c:\\users\\andrei\\documents\\projetos\\e-commerce\\e-commerce\\dto\\produtodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -66,7 +78,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -75,6 +87,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Model\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "E-Commerce\\Model\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Model\\ItemCarrinho.cs",
+              "RelativeToolTip": "E-Commerce\\Model\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T14:53:32.595Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CarrinhoSemUsuarioid.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\CarrinhoSemUsuarioid.cs",
+              "RelativeDocumentMoniker": "E-Commerce\\Dto\\CarrinhoSemUsuarioid.cs",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\CarrinhoSemUsuarioid.cs",
+              "RelativeToolTip": "E-Commerce\\Dto\\CarrinhoSemUsuarioid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T14:51:13.194Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Program.cs",
+              "RelativeDocumentMoniker": "E-Commerce\\Program.cs",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Program.cs",
+              "RelativeToolTip": "E-Commerce\\Program.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T13:53:12.186Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Model\\Usuario.cs",
+              "RelativeDocumentMoniker": "E-Commerce\\Model\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Model\\Usuario.cs",
+              "RelativeToolTip": "E-Commerce\\Model\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T13:40:29.281Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "CarrinhoDtoQuantidade.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\CarrinhoDtoQuantidade.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Dto\\CarrinhoDtoQuantidade.cs",
@@ -100,13 +164,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ItemCarrinhoService.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Service\\ItemCarrinhoService.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Service\\ItemCarrinhoService.cs",
               "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Service\\ItemCarrinhoService.cs",
               "RelativeToolTip": "E-Commerce\\Service\\ItemCarrinhoService.cs",
-              "ViewState": "AgIAAG8AAAAAAAAAAAAmwIUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAcwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T19:25:50.606Z",
               "EditorCaption": "",
@@ -114,33 +178,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "ItemCarrinhoController.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Controllers\\ItemCarrinhoController.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Controllers\\ItemCarrinhoController.cs",
               "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Controllers\\ItemCarrinhoController.cs",
               "RelativeToolTip": "E-Commerce\\Controllers\\ItemCarrinhoController.cs",
-              "ViewState": "AgIAADwAAAAAAAAAAAAIwFoAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAIwHUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T19:26:25.133Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "ItemCarrinhoRepository.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Repository\\ItemCarrinhoRepository.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Repository\\ItemCarrinhoRepository.cs",
               "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Repository\\ItemCarrinhoRepository.cs",
               "RelativeToolTip": "E-Commerce\\Repository\\ItemCarrinhoRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAQwC8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T19:25:52.471Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "carrinhoDtoResponse.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\carrinhoDtoResponse.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Dto\\carrinhoDtoResponse.cs",
@@ -153,7 +219,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "ProdutoDto.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\ProdutoDto.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Dto\\ProdutoDto.cs",
@@ -166,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "UsuarioController.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Controllers\\UsuarioController.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Controllers\\UsuarioController.cs",
@@ -179,7 +245,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 14,
               "Title": "ProdutoController.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Controllers\\ProdutoController.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Controllers\\ProdutoController.cs",
@@ -205,33 +271,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 6,
               "Title": "CarrinhoDto.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\CarrinhoDto.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Dto\\CarrinhoDto.cs",
               "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Dto\\CarrinhoDto.cs",
               "RelativeToolTip": "E-Commerce\\Dto\\CarrinhoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T19:48:18.876Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "ProdutoRepository.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Repository\\ProdutoRepository.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Repository\\ProdutoRepository.cs",
               "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Repository\\ProdutoRepository.cs",
               "RelativeToolTip": "E-Commerce\\Repository\\ProdutoRepository.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCIAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T19:44:52.289Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 13,
               "Title": "ProdutoService.cs",
               "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Service\\ProdutoService.cs",
               "RelativeDocumentMoniker": "E-Commerce\\Service\\ProdutoService.cs",
@@ -240,19 +306,6 @@
               "ViewState": "AgIAABMAAAAAAAAAAAAiwDkAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-16T19:44:50.727Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ItemCarrinho.cs",
-              "DocumentMoniker": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Model\\ItemCarrinho.cs",
-              "RelativeDocumentMoniker": "E-Commerce\\Model\\ItemCarrinho.cs",
-              "ToolTip": "C:\\Users\\Andrei\\Documents\\Projetos\\E-Commerce\\E-Commerce\\Model\\ItemCarrinho.cs",
-              "RelativeToolTip": "E-Commerce\\Model\\ItemCarrinho.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-16T19:25:54.679Z",
               "OwnerCaption": "%2"
             }
           ]

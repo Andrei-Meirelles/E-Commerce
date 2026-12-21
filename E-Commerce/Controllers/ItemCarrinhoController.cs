@@ -44,7 +44,7 @@ namespace CadastroProjeto.Controllers
 
         [HttpPost]
 
-        public async Task<IActionResult> AdicionarCarrinho(CarrinhoDto carrinhoDto)
+        public async Task<IActionResult> AdicionarCarrinho(CarrinhoSemUsuarioid carrinhodto)
         {
             var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
 
@@ -56,7 +56,7 @@ namespace CadastroProjeto.Controllers
             }
 
 
-           var cadastro = await _ics.AdicionarProduto(carrinhoDto, usuarioid);
+           var cadastro = await _ics.AdicionarProduto(carrinhodto, usuarioid);
 
 
 
@@ -87,6 +87,33 @@ namespace CadastroProjeto.Controllers
             {
                 return NotFound();
             }
+
+            return Ok();
+
+        }
+
+        [HttpDelete("{id}")]
+
+        public async Task<IActionResult> DeletarCarrinhoId(int id)
+        {
+
+            var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
+
+            if (claim == null || !int.TryParse(claim.Value, out int usuarioid))
+            {
+                return Unauthorized();
+            }
+
+
+            var deletarCarrinho = await _ics.RemoverCarrinho(id,usuarioid);
+
+            if (deletarCarrinho == false)
+            {
+
+                return NotFound();
+                    
+            }
+
 
             return Ok();
 

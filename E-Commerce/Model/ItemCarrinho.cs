@@ -3,18 +3,21 @@
     public class ItemCarrinhos
     {
         public int Id { get; set; }
-        public int ProdutoId { get; set; }
-        public int UsuarioId { get; set; }
+        public int IdProduto{ get; set; }
+        public int IdUsuario { get; set; }
         public int Quantidade { get; set; }
 
 
         public ItemCarrinhos(int produtoid, int usuarioid, int quantidade)
         {
-            ProdutoId = produtoid;
-            UsuarioId = usuarioid;
+            IdProduto = produtoid;
+            IdUsuario = usuarioid;
             Quantidade = quantidade;
         }
 
+        public ItemCarrinhos()
+        {
 
+        }
     }
 }

@@ -17,12 +17,17 @@ namespace CadastroProjeto.Repository
 
         public async Task<List<ItemCarrinhos>> ListarCarrinho(int id)
         {
-            return await _repo.ItemCarrinho.Where(x => x.UsuarioId == id).ToListAsync();
+            return await _repo.ItemCarrinho.Where(x => x.IdUsuario == id).ToListAsync();
         }
 
         public async Task<ItemCarrinhos?> ListarCarrinhoId(int id,int usuariosid)
         {
-            return await _repo.ItemCarrinho.FirstOrDefaultAsync(x => x.Id == id && x.UsuarioId == usuariosid);
+            return await _repo.ItemCarrinho.FirstOrDefaultAsync(x => x.Id == id && x.IdUsuario == usuariosid);
+        }
+
+        public async Task<ItemCarrinhos?> FirstOrDefault(int ProdutoId, int UsuarioId)
+        {
+            return await _repo.ItemCarrinho.FirstOrDefaultAsync(x => x.IdProduto == ProdutoId && x.IdUsuario == UsuarioId);
         }
 
 
