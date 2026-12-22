@@ -1,6 +1,8 @@
 ﻿using CadastroProjeto.Dto;
 using CadastroProjeto.Model;
 using CadastroProjeto.Repository;
+using ECommerce.Return;
+using Return;
 
 namespace CadastroProjeto.Service
 {
@@ -32,34 +34,64 @@ namespace CadastroProjeto.Service
         }
 
 
-        public async Task<Produtos?> AdicionarPServ(ProdutoDto produto)
+        public async Task<ResultadoOP> AdicionarPServ(ProdutoDto produto)
         {
+
             if (produto == null)
             {
-                return null;
+                return new ResultadoOP
+                {
+                    status = Status.Dadosinválidos,
+                    mensagem = "Dados inválidos"
+                };
+            }
+          
+            var Existe = await _rep.ProdutoExiste(produto.Nome);
+
+            if (Existe)
+            {
+                return new ResultadoOP
+                {
+                    status = Status.Jaexiste,
+                    mensagem = "Produto ja existe"
+                };
             }
 
             var novoproduto = new Produtos(produto.Nome, produto.Preco, produto.Quantidade);
+  
 
             await _rep.AdicionarProduto(novoproduto);
 
-            return novoproduto;
+            return new ResultadoOP
+            {
+                status = Status.Sucesso,
+                mensagem = "Produto adicionado",
+                Produto = novoproduto
+            };
 
 
 
         }
-        public async Task<Produtos?> AtualizarPServ(int id,ProdutoDto produto)
+        public async Task<ResultadoOP> AtualizarPServ(int id,ProdutoDto produto)
 
         {
             if (produto == null)
             {
-                return null;
+                return new ResultadoOP
+                {
+                    status = Status.Dadosinválidos,
+                    mensagem = "Dados inválidos"
+                };
             }
             var produtoOld = await _rep.ListarProdutoID(id);
 
             if (produtoOld == null)
             {
-                return null;
+                return new ResultadoOP
+                {
+                    status = Status.NaoEncontrado,
+                    mensagem = "Produto não encontrado"
+                };
             }
 
             produtoOld.Nome = produto.Nome;
@@ -68,20 +100,32 @@ namespace CadastroProjeto.Service
 
             await _rep.AtualizarProduto();
 
-            return produtoOld;
-
+            return new ResultadoOP
+            {
+                status = Status.Sucesso,
+                mensagem = "Produto atualizado",
+                Produto = produtoOld
+            };
         }
 
-        public async Task<bool> RemoverPServ(int id)
+        public async Task<ResultadoOP> RemoverPServ(int id)
         {
             var produto = await _rep.ListarProdutoID(id);
             if(produto == null)
             {
-                return false;
+                return new ResultadoOP
+                {
+                    status = Status.NaoEncontrado,
+                    mensagem = "Produto não encontrado"
+                };
             }
             await _rep.RemoverProduto(produto);
 
-            return true;
+            return new ResultadoOP
+            {
+                status = Status.Sucesso,
+                mensagem = "Produto Removido"
+            };
 
 
         }

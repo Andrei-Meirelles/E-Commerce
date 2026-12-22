@@ -21,33 +21,40 @@ namespace CadastroProjeto.Service
             _configuration = configuration;
         }
 
-        public async Task<bool> Cadastrar(UsuarioDto usuarioDto)
+        public async Task<(bool, string mensagem)> Cadastrar(UsuarioDto usuarioDto)
         {
             if (usuarioDto == null)
             {
-                return false;
+                return (false, "Dados inválidos");
             }
 
             
 
             string senhasegura = BCrypt.Net.BCrypt.HashPassword(usuarioDto.Senha);
+
+            var emailexist = await _Repo.FirstOrDefault(usuarioDto.Email);
+            if (emailexist == null)
+            {
+                return (false, "Email existente");
+
+            }
             var usuarionovo = new Usuarios(usuarioDto.Nome, usuarioDto.Email, senhasegura);
             await _Repo.Cadastrar(usuarionovo);
 
-            return true;
+            return (true, "");
 
         }
 
-        public async Task<string?> Login(DtoLogin dtoLogin)
+        public async Task<(bool, string mensagem)> Login(DtoLogin dtoLogin)
         {
             if (dtoLogin == null)
             {
-                return null;
+                return (false, "Dados inválidos");
             }
             var emailexist = await _Repo.FirstOrDefault(dtoLogin.Email);
             if(emailexist == null)
             {
-                return null;
+                return (false, "Email inválido");
 
             }
 
@@ -55,7 +62,7 @@ namespace CadastroProjeto.Service
 
             if(!senhaver)
             {
-                return null;
+                return (false, "Senha inválida");
             }
 
             var tokenhandler = new JwtSecurityTokenHandler();
@@ -90,7 +97,7 @@ namespace CadastroProjeto.Service
             var token = tokenhandler.WriteToken(RealToken);
 
 
-            return token;
+            return (true, $"{token}");
 
 
         }

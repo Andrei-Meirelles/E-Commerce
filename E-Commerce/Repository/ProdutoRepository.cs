@@ -24,6 +24,11 @@ namespace CadastroProjeto.Repository
           
         }
 
+        public async Task<bool> ProdutoExiste(string Nome)
+        {
+            return await _uc.Produtos.AnyAsync(x => x.Nome == Nome);
+        }
+
         public async Task AdicionarProduto(Produtos produto)
 
         {

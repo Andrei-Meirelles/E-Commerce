@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 
 namespace ECommerce.Dto
 {
@@ -7,8 +8,8 @@ namespace ECommerce.Dto
 
 {
 
-        
-        [Range(1,1000000)]
+        [DefaultValue(0)]
+        [Range(1, int.MaxValue)]
         public int Quantidade { get; set; }
 
 

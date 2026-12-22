@@ -20,13 +20,13 @@ namespace CadastroProjeto.Controllers
         }
 
         [HttpPost("Cadastrar")]
-        public async Task<IActionResult> Cadastrar(UsuarioDto usuariodto)
+        public async Task<IActionResult> Cadastrar([FromForm]UsuarioDto usuariodto)
         {
             var cadastrar = await _Serv.Cadastrar(usuariodto);
 
-            if (!cadastrar)
+            if (!cadastrar.Item1)
             {
-                return BadRequest(new { message = "Dados inválidos" });
+                return BadRequest(cadastrar.mensagem);
             }
 
             return Created("", new { message = "Cadastro finalizado" });
@@ -36,13 +36,13 @@ namespace CadastroProjeto.Controllers
         }
         [HttpPost("login")]
 
-        public async Task<IActionResult> Login (DtoLogin logindto)
+        public async Task<IActionResult> Login ([FromForm]DtoLogin logindto)
         {
             var login = await _Serv.Login(logindto);
 
-            if (login == null)
+            if (!login.Item1)
             {
-                return NotFound("Usuario não encontrado");
+                return NotFound(login.mensagem);
             }
 
             return Ok($"Login efetuado\n\nToken:{login}");

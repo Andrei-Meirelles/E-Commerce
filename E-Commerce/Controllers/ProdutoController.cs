@@ -3,6 +3,7 @@ using CadastroProjeto.Service;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System.Data;
+using ECommerce.Return;
 
 namespace CadastroProjeto.Controllers
 {
@@ -25,7 +26,6 @@ namespace CadastroProjeto.Controllers
         public async Task<IActionResult> ListarP()
         {
             var Plista = await _ps.ListarPServ(); 
-
            
             return Ok(Plista);
 
@@ -43,7 +43,7 @@ namespace CadastroProjeto.Controllers
 
             if (Plista == null)
             {
-                return NotFound();
+                return NotFound("Produto não encontrado");
             }
 
             
@@ -55,38 +55,61 @@ namespace CadastroProjeto.Controllers
         [Authorize(Roles = "Admin")]
         [HttpPost]
 
-        public async Task<IActionResult> CriarP(ProdutoDto produto)
+        public async Task<IActionResult> CriarP([FromForm]ProdutoDto produto)
         {
             var newproduto = await _ps.AdicionarPServ(produto);
 
-            if (newproduto == null)
+
+            switch (newproduto.status)
             {
-                return BadRequest();
+                case Status.Sucesso:
+                    return CreatedAtAction(nameof(ListarPId), new { id = newproduto.Produto!.Id }, newproduto.Produto);
+
+
+                case Status.Dadosinválidos:
+                    return BadRequest(newproduto.mensagem);
+
+                case Status.Jaexiste:
+                    return Conflict(newproduto.mensagem);
+
+
+                default:
+                    return StatusCode(500);
+
+
             }
-
-            return CreatedAtAction(nameof(ListarPId), new { id = newproduto.Id }, newproduto);
-
 
         }
 
 
         [Authorize(Roles = "Admin")]
         [HttpPut("{id}")]
-        public async Task<IActionResult> AtualizarP(int id, ProdutoDto produtodto)
+        public async Task<IActionResult> AtualizarP(int id, [FromForm]ProdutoDto produtodto)
         {
-            if(produtodto == null)
-            {
-                return BadRequest();
-            }
+          
 
             var produto = await _ps.AtualizarPServ(id, produtodto);
 
-            if (produto == null)
+            switch (produto.status)
             {
-                return NotFound();
+                case Status.Sucesso:
+                    return Ok(produto.Produto);
+
+
+                case Status.Dadosinválidos:
+                    return BadRequest(produto.mensagem);
+
+                case Status.NaoEncontrado:
+                    return NotFound(produto.mensagem);
+
+
+                default:
+                    return StatusCode(500);
+
+
             }
 
-            return Ok(produto);
+           
         }
 
         [Authorize(Roles = "Admin")]
@@ -95,12 +118,26 @@ namespace CadastroProjeto.Controllers
         { 
             var produto = await _ps.RemoverPServ(id);
 
-            if (produto == false)
+            switch (produto.status)
             {
-                return NotFound();
+                case Status.Sucesso:
+                    return NoContent();
+
+
+                case Status.Dadosinválidos:
+                    return BadRequest(produto.mensagem);
+
+                case Status.NaoEncontrado:
+                    return NotFound(produto.mensagem);
+
+
+                default:
+                    return StatusCode(500);
+
+
             }
 
-            return Ok();
+          
                 
         }
             

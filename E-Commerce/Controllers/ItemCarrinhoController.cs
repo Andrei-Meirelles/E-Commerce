@@ -44,7 +44,7 @@ namespace CadastroProjeto.Controllers
 
         [HttpPost]
 
-        public async Task<IActionResult> AdicionarCarrinho(CarrinhoSemUsuarioid carrinhodto)
+        public async Task<IActionResult> AdicionarCarrinho([FromForm]CarrinhoSemUsuarioid carrinhodto)
         {
             var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
 
@@ -68,7 +68,7 @@ namespace CadastroProjeto.Controllers
         [HttpPut("{id}")]
 
 
-        public async Task<IActionResult> AtualizarCarrinho(int id,CarrinhoDtoQuantidade quantidade)
+        public async Task<IActionResult> AtualizarCarrinho([FromForm]int id,CarrinhoDtoQuantidade quantidade)
 
         {
             var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
@@ -94,7 +94,7 @@ namespace CadastroProjeto.Controllers
 
         [HttpDelete("{id}")]
 
-        public async Task<IActionResult> DeletarCarrinhoId(int id)
+        public async Task<IActionResult> DeletarCarrinhoId([FromForm]int id)
         {
 
             var claim = (User.FindFirst(ClaimTypes.NameIdentifier));
